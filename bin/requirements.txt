@@ -1,0 +1,4 @@
+selenium>=4.20,<5
+Pillow>=10.0,<13
+requests>=2.31,<3
+keyring>=25.0,<27

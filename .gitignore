@@ -1,0 +1,27 @@
+# Python & IDE
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+
+# Private data, browser session, logs and credentials
+data/*.db
+data/*.sqlite*
+data/chrome-profile/
+data/logs/
+data/diagnostics/
+data/images/*
+data/exports/*
+!data/images/.keep
+!data/exports/.keep
+
+backups/*
+!backups/.keep
+
+config/*
+!config/.keep
+
+# Local archives
+*.zip
+
+data/review_batches/
